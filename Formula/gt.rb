@@ -1,8 +1,8 @@
 class Gt < Formula
   desc "Define, maintain, and go to shortcuts to files, folders, and URLs"
   homepage "https://github.com/poiurewq/gt"
-  url "https://github.com/poiurewq/gt/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "1129a6ff8e96b526fe6425501152db5bbf6587e4e4edce39c35ca534a5f64429"
+  url "https://github.com/poiurewq/gt/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "1396025881d637da537d4c63196612233a4c881255ec2ad19b3c3c192fbb4de8"
   license "MIT"
 
   depends_on :macos
