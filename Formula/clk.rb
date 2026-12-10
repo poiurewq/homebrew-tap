@@ -1,8 +1,8 @@
 class Clk < Formula
   desc "Clock in & out of work, tracking minutes spent per day"
   homepage "https://github.com/poiurewq/scripts"
-  url "https://github.com/poiurewq/scripts/archive/refs/tags/clk-v2.0.0.tar.gz"
-  sha256 "f7ffd8e64e2e9a00143665ad900b35d5aeeb1c316477e20ca23df559677a4db8"
+  url "https://github.com/poiurewq/scripts/archive/refs/tags/clk-v2.1.1.tar.gz"
+  sha256 "90ea7e72ecdb78d8b04697dd8987213e7df09f4321830b03e3d2cfcdb3735a11"
   license "MIT"
 
   depends_on "bash"
