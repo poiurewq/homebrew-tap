@@ -8,7 +8,7 @@ class Gt < Formula
   depends_on :macos
 
   def install
-    (share/"gt").install "gt", "init.zsh", "help.zsh", "completion"
+    pkgshare.install "gt", "init.zsh", "help.zsh", "completion"
     man1.install "gt.1"
   end
 
@@ -33,6 +33,6 @@ class Gt < Formula
   end
 
   test do
-    assert_match "gt #{version}", shell_output("zsh -c 'source #{share}/gt/init.zsh gt && gt -v'")
+    assert_match "gt #{version}", shell_output("zsh -c 'source #{pkgshare}/init.zsh gt && gt -v'")
   end
 end
